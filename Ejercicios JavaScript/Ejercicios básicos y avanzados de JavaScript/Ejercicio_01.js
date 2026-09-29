@@ -16,5 +16,5 @@ let sum = height + length;
 console.log(miSuperheroeFavorito);
 console.log(numeroFavorito);
 console.log(height);
-console.log(lenght);
+console.log(length);
 console.log(sum);

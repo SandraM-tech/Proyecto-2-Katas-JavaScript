@@ -1,4 +1,5 @@
-//Ejercicio 3.1
+// Ejercicio 3.1
+
 const users = [
   { id: 1, name: 'Abel' },
   { id: 2, name: 'Julia' },
@@ -12,15 +13,10 @@ const userNames = users.map((user) => {
 
 console.log(userNames);
 
-//Ejercicio 3.2
-const users = [
-  { id: 1, name: 'Abel' },
-  { id: 2, name: 'Julia' },
-  { id: 3, name: 'Pedro' },
-  { id: 4, name: 'Amanda' }
-];
 
-const userNames = users.map((user) => {
+// Ejercicio 3.2
+
+const modifiedUserNames = users.map((user) => {
 
   if (user.name.startsWith("A")) {
     return "Anacleto";
@@ -29,9 +25,11 @@ const userNames = users.map((user) => {
   return user.name;
 });
 
-console.log(userNames);
+console.log(modifiedUserNames);
 
-//Ejercicio 3.3
+
+// Ejercicio 3.3
+
 const cities = [
   { isVisited: true, name: 'Tokyo' },
   { isVisited: false, name: 'Madagascar' },
